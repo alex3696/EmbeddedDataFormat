@@ -182,7 +182,7 @@ public class GenSerializationTests
         using var reader = new EdfTextReader(memoryStream);
         if (!reader.ReadBlock())
             Assert.Fail("there are no block");
-        if(reader.GetBlockType() != EdfBlockType.Config)
+        if (reader.GetBlockType() != EdfBlockType.Config)
             Assert.Fail("there are no config block");
         if (!reader.ReadBlock())
             Assert.Fail("there are no block");

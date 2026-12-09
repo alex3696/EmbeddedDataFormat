@@ -40,7 +40,11 @@ public static class GlobalResolverRegistry
     // Сюда внешние проекты будут складывать свои резолверы
     public static void Register(IFormatterResolver resolver)
     {
-        lock (_resolvers) { _resolvers.Add(resolver); }
+        lock (_resolvers)
+        {
+            if (null == _resolvers.Find(item => ReferenceEquals(item, resolver)))
+                _resolvers.Add(resolver);
+        }
     }
     public static IFormatterResolver BuildComposite()
     {
