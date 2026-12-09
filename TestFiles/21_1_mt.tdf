@@ -1,0 +1,127 @@
+//Edf Config: VersMajor; VersMinor; Blocksize; Encoding; Flags
+<~{0;3;512;65001;0;}>
+
+<? {10;"";} Struct "FileTypeId"
+{
+  UInt16 "Type";
+  UInt16 "Version";
+}>
+<= {21;1;}>
+
+<? {11;"BeginDateTime";} Struct "DateTimeTz"
+{
+  UInt16 "Year";
+  UInt8 "Month";
+  UInt8 "Day";
+  UInt8 "Hour";
+  UInt8 "Min";
+  UInt8 "Sec";
+  UInt16 "mSec";
+  Int8 "Tz";
+}>
+<= {2026;10;30;14;0;52;0;7;}>
+
+<? {12;"Position";} Struct "Position"
+{
+  String "Field";
+  String "Cluster";
+  String "Well";
+  String "Shop";
+}>
+<= {"404";"Damn Cluster";"Damn Well";"404";}>
+
+<? {13;"DevInfo";} Struct "DeviceInfo"
+{
+  UInt16 "SwId";
+  UInt16 "SwModel";
+  UInt16 "SwRevision";
+  UInt16 "HwId";
+  UInt16 "HwModel";
+  UInt64 "HwNumber";
+}>
+<= {96;1;1;96;1;0;}>
+
+<? {1000;"TMCommonInfo";} Struct "TMCommonInfo"
+{
+  UInt8 "DevQty";
+  UInt8 "Media";
+  UInt32 "TimeDiscrete";
+  Int32 "NoDataMark";
+}>
+<= {7;1;1;-999999999;}>
+
+<? {1001;"TMDeviceInfo";} Struct "TMDeviceInfo"
+{
+  UInt8 "Idx";
+  UInt8 "Addr";
+  String "SensType";
+  UInt16 "SensVer";
+  UInt16 "Location";
+  Int32 "Depth,mm";
+  String "SensNum";
+  UInt16 "Par1";
+  UInt16 "Par2";
+  UInt16 "Par3";
+}>
+<= {1;3;"Metris Extreme";1;0;0;"010103";3;0;0;}>
+<= {2;7;"Metris Extreme";1;0;0;"010106";7;0;0;}>
+<= {3;4;"Metris Extreme";1;0;0;"010104";4;0;0;}>
+<= {4;1;"Metris Extreme";1;0;0;"010101";1;0;0;}>
+<= {5;8;"Metris Extreme";1;0;0;"010107";8;0;0;}>
+<= {6;5;"Metris Extreme";1;0;0;"010105";5;0;0;}>
+<= {7;2;"Metris Extreme";1;0;0;"010102";2;0;0;}>
+
+<? {20;"ChartInfo";} Struct "ChartNType"
+{
+  String "Name";
+  String "Unit";
+  String "API Code";
+  String "Description";
+}>
+<= {"Time";"ms";"";"время измерения от начала дня";}>
+<= {"VPwr";"0.1 V";"";"напряжение питания";}>
+<= {"RIso";"kOhm";"";"сопротивление изоляции";}>
+<= {"Press1";"mBar";"";"давление 1";}>
+<= {"Temp1";"mdegC";"";"температура 1";}>
+<= {"Press2";"mBar";"";"давление 2";}>
+<= {"Temp2";"mdegC";"";"температура 2";}>
+<= {"Press3";"mBar";"";"давление 3";}>
+<= {"Temp3";"mdegC";"";"температура 3";}>
+<= {"Press4";"mBar";"";"давление 4";}>
+<= {"Temp4";"mdegC";"";"температура 4";}>
+<= {"Press5";"mBar";"";"давление 5";}>
+<= {"Temp5";"mdegC";"";"температура 5";}>
+<= {"Press6";"mBar";"";"давление 6";}>
+<= {"Temp6";"mdegC";"";"температура 6";}>
+<= {"Press7";"mBar";"";"давление 7";}>
+<= {"Temp7";"mdegC";"";"температура 7";}>
+
+<? {1017;"ChartMultiData7";} Struct "ChartMultiData7"
+{
+  UInt32 "Time";
+  UInt16 "VPwr";
+  UInt16 "RIso";
+  Int32 "Press1";
+  Int32 "Temp1";
+  Int32 "Press2";
+  Int32 "Temp2";
+  Int32 "Press3";
+  Int32 "Temp3";
+  Int32 "Press4";
+  Int32 "Temp4";
+  Int32 "Press5";
+  Int32 "Temp5";
+  Int32 "Press6";
+  Int32 "Temp6";
+  Int32 "Press7";
+  Int32 "Temp7";
+}>
+<= {50485000;204;768;7515;91000;7515;91000;7515;91000;7515;91000;7515;91000;7515;91000;-999999999;-999999999;}>
+<= {50486000;204;775;7584;90000;7584;90000;7584;90000;7584;90000;7584;90000;7584;90000;7584;90000;}>
+<= {50487000;204;784;7653;89000;7653;89000;7653;89000;7653;89000;7653;89000;7653;89000;7653;89000;}>
+<= {50488000;204;712;7722;88000;7722;88000;7722;88000;7722;88000;7722;88000;7722;88000;7722;88000;}>
+<= {50489000;205;772;7791;87000;7791;87000;7791;87000;7791;87000;7791;87000;7791;87000;7791;87000;}>
+<= {50490000;205;743;7860;86000;7860;86000;7860;86000;7860;86000;7860;86000;7860;86000;7860;86000;}>
+<= {50491000;204;770;7929;85000;7929;85000;7929;85000;7929;85000;7929;85000;7929;85000;7929;85000;}>
+<= {50492000;205;797;7998;84000;7998;84000;7998;84000;7998;84000;7998;84000;7998;84000;7998;84000;}>
+<= {50493000;204;851;8067;83000;8067;83000;8067;83000;8067;83000;8067;83000;8067;83000;8067;83000;}>
